@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CGPA Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🎓 CGPA Calculator</h1>
+    <p class="tagline">Simple · Accurate · Fast</p>
+
+    <!-- Semester Selection -->
+    <label for="semesterCount">Select Number of Semesters:</label>
+    <select id="semesterCount" onchange="createInputs()">
+      <option value="">-- Select --</option>
+      <option value="2">2</option>
+      <option value="3">3</option>
+      <option value="4">4</option>
+      <option value="5">5</option>
+      <option value="6">6</option>
+      <option value="7">7</option>
+      <option value="8">8</option>
+    </select>
+
+    <!-- Input Fields will be generated here -->
+    <div id="inputFields"></div>
+
+    <!-- Buttons -->
+    <div class="btn-group">
+      <button onclick="calculateCGPA()">Calculate CGPA</button>
+      <button onclick="resetForm()">Reset</button>
+    </div>
+
+    <!-- Result -->
+    <div id="result" class="result-card"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
